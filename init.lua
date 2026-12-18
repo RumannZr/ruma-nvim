@@ -5,5 +5,6 @@ require("options")
 require("keymaps")
 require("commands")
 require("pack")
-vim.cmd.colorscheme("rose-pine")
 
+local ok, matugen = pcall(require, 'matugen')
+if ok then matugen.setup() end

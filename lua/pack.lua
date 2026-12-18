@@ -1,5 +1,4 @@
 vim.pack.add({
-    "https://github.com/rose-pine/neovim",
     "https://github.com/nvim-mini/mini.nvim",
     "https://github.com/rafamadriz/friendly-snippets",
     { src = "https://github.com/nvim-treesitter/nvim-treesitter", branch = "main" },
@@ -8,13 +7,7 @@ vim.pack.add({
     "https://github.com/tpope/vim-fugitive",
     "https://github.com/akinsho/toggleterm.nvim",
     "https://github.com/kdheepak/lazygit.nvim",
-})
-
--- rose-pine settings
-require("rose-pine").setup({
-    styles = {
-        transparency = true,
-    },
+    "https://github.com/RRethy/base16-nvim",
 })
 
 -- toggleterm setup
